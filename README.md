@@ -22,6 +22,8 @@ A decision dashboard built with SQL (BigQuery, DuckDB) and Streamlit. Two datase
 | What is not the problem | Device: desktop, mobile and tablet are within 2 points at checkout |
 | Data caveat | 46% of checkout sessions have no add-to-cart event in the same session |
 
+**Live dashboard:** https://funnel-retention-nwqrasdgennhmsmz6lxom4.streamlit.app/
+
 ## Run it
 ```
 pip install -r requirements.txt
